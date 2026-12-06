@@ -1,0 +1,158 @@
+/* ==========================================================
+   layout.css — page structure (CSS Grid + Flexbox), mobile-first
+   Breakpoints: 48em (768px tablet) and 64em (1024px desktop)
+   ========================================================== */
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section { padding-block: var(--space-6); }
+.section__head { margin-bottom: var(--space-4); }
+.section__head h2 { max-width: 14ch; }
+
+/* ---------- Header / nav (Flexbox) ---------- */
+.site-header {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 100;
+  background: rgba(0, 0, 0, 0.72);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s var(--ease), background 0.3s var(--ease);
+}
+.site-header.is-scrolled {
+  background: rgba(0, 0, 0, 0.88);
+  border-bottom-color: var(--border);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--nav-h);
+}
+.nav__menu {
+  position: absolute;
+  top: var(--nav-h);
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--gutter) var(--space-4);
+  background: var(--black);
+  border-bottom: 1px solid var(--border);
+}
+.js .nav__menu:not(.is-open) { display: none; }
+
+@media (min-width: 48em) {
+  .nav__menu,
+  .js .nav__menu:not(.is-open) {
+    position: static;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: var(--space-4);
+    padding: 0;
+    background: none;
+    border: 0;
+  }
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: calc(var(--nav-h) + var(--space-4)) var(--gutter) var(--space-5);
+  text-align: center;
+  overflow: hidden;
+  isolation: isolate;
+}
+.hero__media { position: absolute; inset: 0; z-index: -1; }
+.hero__media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  max-width: 62rem;
+}
+.hero__cta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+}
+
+/* ---------- Intro ---------- */
+.intro { padding-block: var(--space-6); }
+.intro p { max-width: 24ch; margin-inline: auto; text-align: center; }
+
+/* ---------- Lanes (CSS Grid) ---------- */
+.lanes {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-2);
+}
+@media (min-width: 48em) {
+  .lanes { grid-template-columns: 1fr 1fr; gap: var(--space-3); }
+}
+
+/* ---------- Gallery (CSS Grid) ---------- */
+.gallery__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+.filters { display: flex; flex-wrap: wrap; gap: 0.625rem; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+@media (min-width: 48em) {
+  .grid { grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+}
+@media (min-width: 64em) {
+  .grid { grid-template-columns: repeat(4, 1fr); }
+}
+.gallery__hint { margin-top: var(--space-3); text-align: center; font-size: var(--fs-small); }
+
+/* ---------- About (CSS Grid) ---------- */
+.about {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+  align-items: center;
+}
+@media (min-width: 56em) {
+  .about { grid-template-columns: 0.9fr 1.1fr; gap: var(--space-5); }
+}
+
+/* ---------- Contact ---------- */
+.contact { text-align: center; background: var(--surface); }
+.contact__inner { display: flex; flex-direction: column; align-items: center; gap: var(--space-3); }
+.contact__cta { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-2); margin-top: var(--space-2); }
+
+/* ---------- Footer (Flexbox) ---------- */
+.site-footer { border-top: 1px solid var(--border); padding-block: var(--space-4); font-size: var(--fs-small); }
+.footer__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  align-items: flex-start;
+}
+@media (min-width: 48em) {
+  .footer__inner { flex-direction: row; align-items: center; justify-content: space-between; }
+}
