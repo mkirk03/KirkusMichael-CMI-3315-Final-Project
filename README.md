@@ -3,7 +3,7 @@
 Web Design final project (Option B: Landing Page) by Michael Kirkus.
 Automotive and sports photography landing page with an interactive gallery.
 
-- **Live site:** https://YOUR-GITHUB-USERNAME.github.io/mkirkusphotography/
+- **Live site:** https://mkirk03.github.io/KirkusMichael-CMI-3315-Final-Project/
 - **Figma file:** MKIRKUS Wireframes (wireframes, mockups, prototype)
 - **Desktop prototype:** https://www.figma.com/proto/OfltLflUrBask5mEPWHeDp/MKIRKUS-Wireframes?node-id=23-753&t=1X15ImfKUmpOkkcJ-0&scaling=min-zoom&content-scaling=fixed&page-id=5%3A3&starting-point-node-id=23%3A753&show-proto-sidebar=1&fuid=1704266682521680761
 - **Mobile prototype:** https://www.figma.com/proto/OfltLflUrBask5mEPWHeDp/MKIRKUS-Wireframes?node-id=23-1005&t=1X15ImfKUmpOkkcJ-0&scaling=min-zoom&content-scaling=fixed&page-id=5%3A3&starting-point-node-id=23%3A1005&show-proto-sidebar=1
@@ -40,11 +40,11 @@ favicon.svg  robots.txt  .nojekyll
 
 ## Deploy to GitHub Pages
 
-1. Create a new **public** repo named `mkirkusphotography` on github.com.
+1. Create a new **public** repo on github.com (this one is `KirkusMichael-CMI-3315-Final-Project`).
 2. Upload everything in this folder (drag the files into the repo page, or use git).
 3. Repo **Settings → Pages → Build and deployment → Source: Deploy from a branch → `main` / `(root)` → Save**.
-4. Wait about a minute. The site appears at `https://YOUR-USERNAME.github.io/mkirkusphotography/`.
-5. **Replace `YOUR-GITHUB-USERNAME`** with your real username in `index.html` (canonical, `og:url`, `og:image`, `twitter:image`, JSON-LD) and in this README, then commit.
+4. Wait about a minute. The site appears at `https://mkirk03.github.io/KirkusMichael-CMI-3315-Final-Project/`.
+5. **Replace `mkirk03`** with your real username in `index.html` (canonical, `og:url`, `og:image`, `twitter:image`, JSON-LD) and in this README, then commit.
 
 ## Run it locally
 
