@@ -4,7 +4,7 @@ Web Design final project (Option B: Landing Page) by Michael Kirkus.
 Automotive and sports photography landing page with an interactive gallery.
 
 - **Live site:** https://mkirk03.github.io/KirkusMichael-CMI-3315-Final-Project/
-- **Figma file:** MKIRKUS Wireframes (wireframes, mockups, prototype)
+- **Figma file:** - **Figma file:** [MKIRKUS Wireframes](https://www.figma.com/design/OfltLflUrBask5mEPWHeDp) (wireframes, mockups, prototype)
 - **Desktop prototype:** https://www.figma.com/proto/OfltLflUrBask5mEPWHeDp/MKIRKUS-Wireframes?node-id=23-753&t=1X15ImfKUmpOkkcJ-0&scaling=min-zoom&content-scaling=fixed&page-id=5%3A3&starting-point-node-id=23%3A753&show-proto-sidebar=1&fuid=1704266682521680761
 - **Mobile prototype:** https://www.figma.com/proto/OfltLflUrBask5mEPWHeDp/MKIRKUS-Wireframes?node-id=23-1005&t=1X15ImfKUmpOkkcJ-0&scaling=min-zoom&content-scaling=fixed&page-id=5%3A3&starting-point-node-id=23%3A1005&show-proto-sidebar=1
 
