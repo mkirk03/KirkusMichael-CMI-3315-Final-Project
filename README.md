@@ -46,9 +46,6 @@ favicon.svg  robots.txt  .nojekyll
 4. Wait about a minute. The site appears at `https://mkirk03.github.io/KirkusMichael-CMI-3315-Final-Project/`.
 5. **Replace `mkirk03`** with your real username in `index.html` (canonical, `og:url`, `og:image`, `twitter:image`, JSON-LD) and in this README, then commit.
 
-## Run it locally
-
-Open the folder in VS Code, install the **Live Server** extension, right-click `index.html` → **Open with Live Server**.
 
 ## Test with Lighthouse
 

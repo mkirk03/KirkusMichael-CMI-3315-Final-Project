@@ -49,7 +49,7 @@
   const chips = $$('.chip');
   const tiles = $$('.tile');
   const count = $('#gallery-count');
-  const labels = { all: 'all photos', automotive: 'automotive photos', sports: 'sports photos' };
+  const labels = { all: 'all', automotive: 'automotive', sports: 'sports' };
 
   const applyFilter = (filter) => {
     let shown = 0;
@@ -65,7 +65,7 @@
       }
     });
     chips.forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.filter === filter)));
-    count.textContent = `Showing ${shown} ${labels[filter]}`;
+    count.textContent = filter === 'all' ? `Showing all ${shown} photos` : `Showing ${shown} ${labels[filter]} photos`;
   };
   chips.forEach((chip) => chip.addEventListener('click', () => applyFilter(chip.dataset.filter)));
 
